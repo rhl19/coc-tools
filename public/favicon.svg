@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <!-- Shield gradient -->
+    <linearGradient id="shieldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d1b69"/>
+      <stop offset="35%" stop-color="#1a0533"/>
+      <stop offset="65%" stop-color="#2d1b69"/>
+      <stop offset="100%" stop-color="#1a0533"/>
+    </linearGradient>
+    <!-- Gold gradient -->
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4d03f"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#b8960c"/>
+    </linearGradient>
+    <!-- Star gradient -->
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe066"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+    <!-- Glow filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <!-- Shadow filter -->
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="24" cy="24" r="23" fill="#0d0015" stroke="#d4af37" stroke-width="1" opacity="0.9"/>
+
+  <!-- Shield body -->
+  <path d="M24 4 L40 12 L40 28 Q40 40 24 46 Q8 40 8 28 L8 12 Z" 
+        fill="url(#shieldMain)" 
+        stroke="url(#goldAccent)" 
+        stroke-width="1.5"
+        filter="url(#shadow)"/>
+  
+  <!-- Shield inner border -->
+  <path d="M24 7 L37 14 L37 27 Q37 37 24 43 Q11 37 11 27 L11 14 Z" 
+        fill="none" 
+        stroke="#d4af37" 
+        stroke-width="0.5" 
+        opacity="0.4"/>
+
+  <!-- Crossed swords -->
+  <!-- Sword 1 (top-left to bottom-right) -->
+  <line x1="16" y1="16" x2="32" y2="36" 
+        stroke="url(#goldAccent)" 
+        stroke-width="2" 
+        stroke-linecap="round"
+        filter="url(#glow)"/>
+  <!-- Sword 1 handle -->
+  <line x1="13" y1="18" x2="19" y2="14" 
+        stroke="#f4d03f" 
+        stroke-width="1.5" 
+        stroke-linecap="round"/>
+  <circle cx="15" cy="15" r="2" fill="#f4d03f" opacity="0.9"/>
+
+  <!-- Sword 2 (top-right to bottom-left) -->
+  <line x1="32" y1="16" x2="16" y2="36" 
+        stroke="url(#goldAccent)" 
+        stroke-width="2" 
+        stroke-linecap="round"
+        filter="url(#glow)"/>
+  <!-- Sword 2 handle -->
+  <line x1="35" y1="18" x2="29" y2="14" 
+        stroke="#f4d03f" 
+        stroke-width="1.5" 
+        stroke-linecap="round"/>
+  <circle cx="33" cy="15" r="2" fill="#f4d03f" opacity="0.9"/>
+
+  <!-- Center star -->
+  <polygon points="24,20 25.5,24 30,24 26.5,27 28,31 24,28.5 20,31 21.5,27 18,24 22.5,24" 
+           fill="url(#starGrad)" 
+           filter="url(#glow)"
+           opacity="0.95"/>
+
+  <!-- Bottom sword tips -->
+  <circle cx="16" cy="36" r="1.2" fill="#d4af37" opacity="0.7"/>
+  <circle cx="32" cy="36" r="1.2" fill="#d4af37" opacity="0.7"/>
+</svg>

@@ -1,0 +1,113 @@
+{
+  "name": "Clash Intelligence Pro",
+  "short_name": "ClashIntel",
+  "description": "Advanced Clash of Clans Companion – Strategy, Analytics & AI-Powered Insights",
+  "start_url": "/",
+  "id": "/clash-intelligence-pro",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1a0533",
+  "background_color": "#0d0015",
+  "lang": "en-US",
+  "dir": "ltr",
+  "categories": [
+    "games",
+    "utilities",
+    "entertainment",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192x192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "48x48",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View your player dashboard",
+      "url": "/?screen=dashboard",
+      "icons": [
+        {
+          "src": "/icon-192x192.svg",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "War Intelligence",
+      "short_name": "War Intel",
+      "description": "Check war readiness and strategy",
+      "url": "/?screen=war",
+      "icons": [
+        {
+          "src": "/icon-192x192.svg",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Upgrade Planner",
+      "short_name": "Upgrades",
+      "description": "Plan your next upgrades",
+      "url": "/?screen=upgrades",
+      "icons": [
+        {
+          "src": "/icon-192x192.svg",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Clan Dashboard",
+      "short_name": "Clan",
+      "description": "View clan analytics",
+      "url": "/?screen=clan",
+      "icons": [
+        {
+          "src": "/icon-192x192.svg",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "scope": "/",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "edge_side_panel": {
+    "preferred_width": 420
+  },
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "handle_links": "preferred"
+}

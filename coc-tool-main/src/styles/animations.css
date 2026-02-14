@@ -1,0 +1,129 @@
+/* --------------------------------------------------------------------------
+   Clash Intelligence Pro - Custom Animations
+   Theme: Magic, Gold, and Tech
+   -------------------------------------------------------------------------- */
+
+/* Pulse effect for "active" status dots */
+@keyframes pulse-green {
+  0% {
+    box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(76, 175, 80, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(76, 175, 80, 0);
+  }
+}
+
+.status-dot-pulse {
+  animation: pulse-green 2s infinite;
+}
+
+/* Shimmer effect for loading skeletons or premium cards */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.shimmer-effect {
+  animation: shimmer 2s infinite linear;
+  background: linear-gradient(to right, rgba(255,255,255,0.05) 4%, rgba(255,255,255,0.15) 25%, rgba(255,255,255,0.05) 36%);
+  background-size: 1000px 100%;
+}
+
+/* Floating animation for Shield/Logo */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.float-anim {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Glow effect for text */
+@keyframes text-glow {
+  0%, 100% {
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.6), 0 0 30px rgba(212, 175, 55, 0.4);
+  }
+}
+
+.text-glow-gold {
+  animation: text-glow 3s infinite alternate;
+}
+
+/* Slide Up Fade In (CSS alternative to Framer Motion for simple lists) */
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stagger-list-item {
+  opacity: 0;
+  animation: slideUpFade 0.5s ease forwards;
+}
+
+.stagger-list-item:nth-child(1) { animation-delay: 0.1s; }
+.stagger-list-item:nth-child(2) { animation-delay: 0.2s; }
+.stagger-list-item:nth-child(3) { animation-delay: 0.3s; }
+.stagger-list-item:nth-child(4) { animation-delay: 0.4s; }
+.stagger-list-item:nth-child(5) { animation-delay: 0.5s; }
+.stagger-list-item:nth-child(6) { animation-delay: 0.6s; }
+
+/* Rotating border for "AI Processing" state */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.spin-slow {
+  animation: spin 8s linear infinite;
+}
+
+/* Upgrade Card Highlight Sweep */
+@keyframes sweep {
+  0% {
+    left: -100%;
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    left: 100%;
+    opacity: 0;
+  }
+}
+
+.sweep-highlight {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transform: skewX(-20deg);
+  animation: sweep 3s infinite ease-in-out;
+  pointer-events: none;
+}

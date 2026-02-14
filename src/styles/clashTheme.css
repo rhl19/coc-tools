@@ -1,0 +1,90 @@
+/* --------------------------------------------------------------------------
+   Clash Intelligence Pro - Global Theme Overrides
+   -------------------------------------------------------------------------- */
+
+/* Glass Morphism Utility Classes */
+.glass {
+  background: rgba(30, 10, 62, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+.glass-dark {
+  background: rgba(13, 0, 21, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-gold {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(0, 0, 0, 0.3));
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.1);
+}
+
+/* Scrollbar hiding for horizontal scroll containers */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Text Gradients */
+.gradient-text-gold {
+  background: linear-gradient(180deg, #fff 20%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-elixir {
+  background: linear-gradient(180deg, #ff9ce6 0%, #c52695 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Custom Chart Tooltip */
+.custom-tooltip {
+  background-color: rgba(13, 0, 21, 0.9) !important;
+  border: 1px solid #d4af37 !important;
+  border-radius: 8px !important;
+  padding: 8px 12px !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5) !important;
+}
+
+.recharts-tooltip-label {
+  color: #d4af37 !important;
+  font-family: 'Orbitron', sans-serif !important;
+  font-size: 0.8rem !important;
+  margin-bottom: 4px !important;
+}
+
+.recharts-tooltip-item {
+  color: #fff !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 0.8rem !important;
+  padding: 0 !important;
+}
+
+/* Form Autofill Fix (Dark Mode) */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #1e0a3e inset !important;
+  -webkit-text-fill-color: white !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Grid Layout Helper */
+.grid-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+}

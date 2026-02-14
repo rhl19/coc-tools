@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#1a0533" />
+    <meta name="background-color" content="#0d0015" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ClashIntel" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="Clash Intelligence Pro" />
+    <meta name="msapplication-TileColor" content="#1a0533" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Clash Intelligence Pro – Advanced Clash of Clans Companion. Strategy analytics, upgrade planning, war intelligence, and AI-powered insights." />
+    <meta name="keywords" content="clash of clans, coc, strategy, analytics, war planner, upgrade planner, clash companion" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Clash Intelligence Pro" />
+    <meta property="og:description" content="Advanced Clash of Clans Strategy Companion" />
+    <meta property="og:url" content="/" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icon-192x192.svg" />
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Supercell+Magic&family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <title>Clash Intelligence Pro</title>
+
+    <!-- Splash Screen Inline Styles (displays before React loads) -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html, body {
+        overflow: hidden;
+        overscroll-behavior: none;
+        -webkit-overflow-scrolling: touch;
+        background-color: #0d0015;
+        font-family: 'Inter', sans-serif;
+      }
+
+      #root {
+        min-height: 100dvh;
+        background-color: #0d0015;
+      }
+
+      /* Pre-React Loading Screen */
+      .pre-loader {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(ellipse at center, #1a0533 0%, #0d0015 70%);
+        z-index: 99999;
+        gap: 24px;
+      }
+
+      .pre-loader-shield {
+        width: 80px;
+        height: 90px;
+        position: relative;
+        animation: shieldFloat 2s ease-in-out infinite;
+      }
+
+      .pre-loader-shield svg {
+        width: 100%;
+        height: 100%;
+        filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.5));
+      }
+
+      .pre-loader-swords {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100px;
+        height: 100px;
+        animation: swordsPulse 1.5s ease-in-out infinite;
+      }
+
+      .pre-loader-text {
+        font-family: 'Orbitron', monospace;
+        font-size: 14px;
+        font-weight: 600;
+        color: #d4af37;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        animation: textGlow 2s ease-in-out infinite;
+      }
+
+      .pre-loader-bar-container {
+        width: 200px;
+        height: 4px;
+        background: rgba(212, 175, 55, 0.15);
+        border-radius: 4px;
+        overflow: hidden;
+      }
+
+      .pre-loader-bar {
+        width: 40%;
+        height: 100%;
+        background: linear-gradient(90deg, #d4af37, #f4d03f, #d4af37);
+        border-radius: 4px;
+        animation: barSlide 1.2s ease-in-out infinite;
+      }
+
+      @keyframes shieldFloat {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+
+      @keyframes swordsPulse {
+        0%, 100% { opacity: 0.7; transform: translate(-50%, -50%) scale(1); }
+        50% { opacity: 1; transform: translate(-50%, -50%) scale(1.1); }
+      }
+
+      @keyframes textGlow {
+        0%, 100% { opacity: 0.7; text-shadow: 0 0 10px rgba(212, 175, 55, 0.3); }
+        50% { opacity: 1; text-shadow: 0 0 20px rgba(212, 175, 55, 0.6); }
+      }
+
+      @keyframes barSlide {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(350%); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Pre-React Loading Screen -->
+      <div class="pre-loader" id="preLoader">
+        <div class="pre-loader-shield" style="position: relative;">
+          <!-- Shield SVG -->
+          <svg viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 5 L90 25 L90 65 Q90 95 50 115 Q10 95 10 65 L10 25 Z" 
+                  fill="url(#shieldGrad)" stroke="#d4af37" stroke-width="2"/>
+            <defs>
+              <linearGradient id="shieldGrad" x1="10" y1="5" x2="90" y2="115">
+                <stop offset="0%" stop-color="#2d1b69"/>
+                <stop offset="50%" stop-color="#1a0533"/>
+                <stop offset="100%" stop-color="#2d1b69"/>
+              </linearGradient>
+            </defs>
+            <!-- Crossed Swords -->
+            <line x1="30" y1="35" x2="70" y2="85" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+            <line x1="70" y1="35" x2="30" y2="85" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+            <!-- Sword handles -->
+            <circle cx="30" cy="35" r="4" fill="#f4d03f"/>
+            <circle cx="70" cy="35" r="4" fill="#f4d03f"/>
+            <circle cx="30" cy="85" r="3" fill="#d4af37"/>
+            <circle cx="70" cy="85" r="3" fill="#d4af37"/>
+            <!-- Star -->
+            <polygon points="50,45 53,55 63,55 55,61 58,71 50,65 42,71 45,61 37,55 47,55" 
+                     fill="#f4d03f" opacity="0.9"/>
+          </svg>
+        </div>
+        <div class="pre-loader-text">Loading Intel</div>
+        <div class="pre-loader-bar-container">
+          <div class="pre-loader-bar"></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
